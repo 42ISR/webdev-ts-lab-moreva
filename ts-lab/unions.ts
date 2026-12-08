@@ -61,7 +61,7 @@ console.log(
   filterByStatus(orders, "new").map((order) => order.id),
 );
 
-// ??
+//
 
 function findOrder(list: IOrder[], id: string): IOrder | undefined {
   return list.find((order) => order.id === id);
